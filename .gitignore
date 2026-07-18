@@ -1,0 +1,16 @@
+# secrets — NEVER commit
+.env
+*.env
+treasury.env
+.config/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# os / logs / junk
+.DS_Store
+*.log
+pipeline.log

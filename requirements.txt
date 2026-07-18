@@ -1,0 +1,4 @@
+requests>=2.31
+hyperliquid-python-sdk>=0.19.0
+eth-account>=0.10
+web3>=6.15
